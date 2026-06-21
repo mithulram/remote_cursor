@@ -5,18 +5,18 @@
 <!--  HEADER                                                            -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24,30&height=220&section=header&text=Mithulram%20G&fontSize=72&fontAlignY=38&animation=twinkling&fontColor=fff&desc=Full-Stack%20Engineer%20%C2%B7%20Tamil%20Nadu%20%C2%B7%20SRMIST&descSize=18&descAlignY=58&descAlign=50" alt="Mithulram G" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24,30&height=220&section=header&text=Mithulram%20G&fontSize=72&fontAlignY=38&animation=twinkling&fontColor=fff&desc=AI%20Engineering%20%C2%B7%20Flutter%20%26%20Backend%20%C2%B7%20Passau%20%C2%B7%20Tamil%20Nadu&descSize=17&descAlignY=58&descAlign=50" alt="Mithulram G" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=I+build+things+that+survive+production.;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Java;Fintech+sandboxes+%26+automotive+security;Currently+caffeinated+%E2%98%95" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=80&lines=Aspiring+AI+Solutions+Architect;Flutter+%C2%B7+Java+%C2%B7+TypeScript+%C2%B7+Python;3%2B+years+shipping+mobile+%26+backend;M.Sc.+AI+Engineering+%40+Uni+Passau+%F0%9F%87%A9%F0%9F%87%AA" alt="Typing intro" />
 
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=mithulram&label=Profile%20views&color=0e4429&style=for-the-badge)](https://github.com/mithulram)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mithulram--portfolio.vercel.app-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white)](https://mithulram-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-gmithulram%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gmithulram@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithulram)
+[![Pub.dev](https://img.shields.io/badge/pub.dev-remote__cursor-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://pub.dev/packages/remote_cursor)
 
 </div>
 
@@ -25,16 +25,19 @@
 ## 👋 Hey there, I'm Mithul
 
 ```diff
-+ Location     : Tamil Nadu, India 🇮🇳
-+ Education    : SRMIST
++ Based in     : Passau, Germany 🇩🇪 · roots in Tamil Nadu 🇮🇳
++ Studying     : M.Sc. AI Engineering @ University of Passau
++ Experience   : 3+ years — Flutter mobile & Java/Spring Boot backend
++ Previously   : Junior Developer @ Xmplar (Bangalore)
 + Mood         : Ship fast, audit faster
 + Safety flag  : LIVE_TRANSFERS_ENABLED = false  // always. seriously.
 + Superpower   : Turning filter kaapi into commits ☕ → 💻 → 🚀
++ Languages    : English · Tamil · Deutsch
 ```
 
-I'm **Mithulram G** — a full-stack engineer who builds across the stack like it's a buffet and I'm *that* friend who tries everything twice.
+I'm **Mithulram G** — an aspiring **AI Solutions Architect** who builds across the stack like it's a buffet and I'm *that* friend who tries everything twice.
 
-From **Flutter apps** that turn your phone into a wireless trackpad, to **fintech monorepos** with double-entry ledgers and transfer state machines, to **automotive cybersecurity** benches that make ECUs nervous — I like systems that are *real*, *tested*, and *honest about what they can't do yet*.
+From **production Flutter apps** on the App Store (CoverMe — fitness workforce management), to **fintech monorepos** with double-entry ledgers, to **automotive cybersecurity** benches that make ECUs nervous — I like systems that are *real*, *tested*, and *honest about what they can't do yet*.
 
 > *"My code has two modes: works on my machine, and works in production after a 2 AM debugging session with strong coffee."*
 
@@ -75,6 +78,19 @@ Automotive security research, BMS telemetry validation, data lineage, and SLO mo
 
 ---
 
+## 🏅 Certifications
+
+<div align="center">
+
+![Azure Solutions Architect Expert](https://img.shields.io/badge/Azure_Solutions_Architect-Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure Administrator](https://img.shields.io/badge/Azure_Administrator-Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Java SE 11 Developer](https://img.shields.io/badge/Java_SE_11-Developer-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python Certified Associate](https://img.shields.io/badge/Python-Certified_Associate-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+---
+
 ## 🔥 Featured Work
 
 > *The greatest hits — or at least the repos I'd show your tech lead without flinching.*
@@ -83,6 +99,7 @@ Automotive security research, BMS telemetry validation, data lineage, and SLO mo
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| [**CoverMe**](https://apps.apple.com/gb/app/coverme-instructor/id6446840487) | Fitness workforce OS — venues find cover instructors in ~21 seconds. Live on App Store & Play Store. | `Flutter` `Firebase` |
 | [**RupeeRoute**](https://github.com/mithulram/rupee-route) | Sandbox remittance platform — EUR/CHF → INR with ledger, state machine & admin RBAC. **No live money. Ever.** | `TypeScript` `NestJS` `Next.js` `Expo` |
 | [**RemoteCursor**](https://github.com/mithulram/remote_cursor) | Turn your phone into a wireless mouse/trackpad via WebSocket. For when your mouse battery dies mid-debug. | `Flutter` `Dart` |
 | [**Secure Asset Access API**](https://github.com/mithulram/secure-asset-access-api) | Classified asset management with RBAC and immutable audit events. | `Java` `Spring Boot` |
@@ -132,6 +149,7 @@ Automotive security research, BMS telemetry validation, data lineage, and SLO mo
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)

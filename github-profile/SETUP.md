@@ -55,8 +55,9 @@ On your profile, pin 6 repos (suggested):
 Go to **Profile → Edit profile** and add:
 
 ```
-Full-stack engineer @ SRMIST · Tamil Nadu · Flutter · Fintech · Automotive Security
-☕ Building RupeeRoute, RemoteCursor & production-grade portfolio projects
+Aspiring AI Solutions Architect · M.Sc. AI Engineering @ Uni Passau
+Flutter & Java/Spring Boot · 3+ yrs · Azure certified
+Building RupeeRoute, RemoteCursor & production apps on App Store
 Portfolio → mithulram-portfolio.vercel.app
 ```
 
@@ -69,6 +70,5 @@ Portfolio → mithulram-portfolio.vercel.app
 
 ## Customize
 
-- **LinkedIn URL**: Update the badge link in `README.md` if your handle differs
-- **Quotes widget**: Powered by [quotes-github-readme](https://github.com/PiyushSuthar/github-readme-quotes)
 - **Stats**: Auto-pull from [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
+- **LinkedIn**: Add a badge in `README.md` if you want one — your portfolio uses email as the primary contact
